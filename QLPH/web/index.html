@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="vi">
+    <head>
+        <meta charset="UTF-8" />
+        <link rel="icon" type="image/svg+xml" href="/favicon.ico" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="google" content="notranslate" />
+        <title>ERP NAWASCO</title>
+    </head>
+    <body>
+        <div id="root"></div>
+        <div id="myModal" class="modal centered" style="display: none">
+            <div class="modal-content">
+                <span class="close">×</span>
+                <div id="loadingIndicator" class="loading-indicator" style="display: none;">
+                    <div class="spinner"></div>
+                    <p>Đang tải...</p>
+                </div>
+                <p id="resultReport"></p>
+            </div>
+            <div id="modal-footer">
+                <button class="buttonModal" style="background-color: #ff4d4f; color: #f0f8ff" id="print" onclick="window.report.toPrint()">
+                    Print
+                </button>
+                <button class="buttonModal" style="background-color: #1da57a; color: #f0f8ff" onclick="window.report.downLoad()">Download</button>
+                <button class="buttonModal" id="closeModalBtn">Đóng</button>
+            </div>
+            <iframe id="PrintIframe" name="foo"></iframe>
+        </div>
+        <script type="module" src="/src/main.tsx"></script>
+        <link rel="stylesheet" href="/src/lib/report.css" />
+        <script type="module" src="/src/lib/report.js"></script>
+    </body>
+</html>

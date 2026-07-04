@@ -1,0 +1,39 @@
+{
+  "iisSettings": {
+    "windowsAuthentication": false,
+    "anonymousAuthentication": true,
+    "iisExpress": {
+      "applicationUrl": "http://localhost:44333/",
+      "sslPort": 0
+    }
+  },
+  "profiles": {
+    "IIS Express": {
+      "commandName": "IISExpress",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "PKS_REPORT_SERVER_URL": "http://113.167.209.20:2222/reportserver",
+        "PKS_REPORT_CLIENT_CREDENTIAL_TYPE": "Ntlm",
+        "PKS_REPORT_USE_DEFAULT_CREDENTIALS": "false",
+        "PKS_REPORT_USERNAME": "WIN-MKJ8D3E2Q0I\\Administrator",
+        "PKS_REPORT_PASSWORD": "Tuan@nh95",
+        "PKS_REPORT_DOMAIN": ""
+      }
+    },
+    "PKS.Web.Host": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "applicationUrl": "http://localhost:44333/",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "PKS_REPORT_SERVER_URL": "http://113.167.209.20:2222/reportserver",
+        "PKS_REPORT_CLIENT_CREDENTIAL_TYPE": "Ntlm",
+        "PKS_REPORT_USE_DEFAULT_CREDENTIALS": "false",
+        "PKS_REPORT_USERNAME": "WIN-MKJ8D3E2Q0I\\Administrator",
+        "PKS_REPORT_PASSWORD": "Tuan@nh95",
+        "PKS_REPORT_DOMAIN": ""
+      }
+    }
+  }
+}

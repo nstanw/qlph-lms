@@ -1,0 +1,49 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    restart: always
+    environment:
+      POSTGRES_DB: ${PKS_POSTGRES_DB:-PKSDB}
+      POSTGRES_USER: ${PKS_POSTGRES_USER:-postgres}
+      POSTGRES_PASSWORD: ${PKS_POSTGRES_PASSWORD:-postgres}
+    ports:
+      - "5432:5432"
+    volumes:
+      - pks_postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${PKS_POSTGRES_USER:-postgres} -d ${PKS_POSTGRES_DB:-PKSDB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  migrator:
+    build:
+      context: .
+      dockerfile: src/PKS.Migrator/Dockerfile
+    environment:
+      ConnectionStrings__Default: "Host=postgres;Port=5432;Database=${PKS_POSTGRES_DB:-PKSDB};Username=${PKS_POSTGRES_USER:-postgres};Password=${PKS_POSTGRES_PASSWORD:-postgres}"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    restart: "no"
+
+  host:
+    build:
+      context: .
+      dockerfile: src/PKS.Web.Host/Dockerfile
+    restart: always
+    environment:
+      ASPNETCORE_ENVIRONMENT: "Staging"
+      ConnectionStrings__Default: "Host=postgres;Port=5432;Database=${PKS_POSTGRES_DB:-PKSDB};Username=${PKS_POSTGRES_USER:-postgres};Password=${PKS_POSTGRES_PASSWORD:-postgres}"
+      App__ServerRootAddress: "${PKS_SERVER_ROOT_ADDRESS:-http://localhost:44311/}"
+      App__ClientRootAddress: "${PKS_CLIENT_ROOT_ADDRESS:-http://localhost:4200/}"
+      App__CorsOrigins: "${PKS_CORS_ORIGINS:-http://localhost:4200,http://localhost:44311}"
+      Kestrel__Endpoints__Http__Url: "http://0.0.0.0:80"
+    ports:
+      - "44311:80"
+    depends_on:
+      migrator:
+        condition: service_completed_successfully
+
+volumes:
+  pks_postgres_data:

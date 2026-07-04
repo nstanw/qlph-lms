@@ -1,0 +1,25 @@
+{"level":"info","message":"API Server đã khởi động và sẵn sàng nhận lệnh","timestamp":"2026-03-11T00:46:36.297Z"}
+{"level":"info","message":"API Server đã khởi động và sẵn sàng nhận lệnh","timestamp":"2026-03-11T01:23:26.373Z"}
+{"level":"info","message":"API Server đã khởi động và sẵn sàng nhận lệnh","timestamp":"2026-03-11T05:53:10.216Z"}
+{"level":"info","message":"API Server đã khởi động và sẵn sàng nhận lệnh","timestamp":"2026-03-11T16:18:17.340Z"}
+{"level":"info","message":"API Server đã khởi động và sẵn sàng nhận lệnh","timestamp":"2026-03-11T16:37:37.616Z"}
+{"level":"info","message":"API Server đã khởi động và sẵn sàng nhận lệnh","timestamp":"2026-03-11T16:39:59.216Z"}
+{"level":"info","message":"API Server đã khởi động và sẵn sàng nhận lệnh","timestamp":"2026-03-12T00:09:32.076Z"}
+{"level":"info","message":"API Server đã khởi động và sẵn sàng nhận lệnh","timestamp":"2026-03-12T01:06:23.897Z"}
+{"level":"info","message":"API Server đã khởi động và sẵn sàng nhận lệnh","timestamp":"2026-03-12T04:40:20.408Z"}
+{"level":"info","message":"API Server đã khởi động và sẵn sàng nhận lệnh","timestamp":"2026-03-12T06:49:37.101Z"}
+{"level":"info","message":"API Server đã khởi động và sẵn sàng nhận lệnh","timestamp":"2026-03-12T07:23:33.218Z"}
+{"level":"info","message":"API Server đã khởi động và sẵn sàng nhận lệnh","timestamp":"2026-03-12T10:23:01.232Z"}
+{"level":"info","message":"API Server đã khởi động và sẵn sàng nhận lệnh","timestamp":"2026-03-12T10:38:00.040Z"}
+{"input":{"code":"GK.0175/2026","nhanVienThiCong":"nvhieu1"},"level":"info","message":"Successfully transferred construction employee (Bản Giao Khoán)","timestamp":"2026-03-13T00:39:14.106Z"}
+{"level":"info","message":"Chuyển nhân viên thi công thành công","params":{"code":"GK.0175/2026","nhanVienThiCong":"nvhieu1"},"result":true,"timestamp":"2026-03-13T00:39:14.106Z"}
+{"input":{"limit":1,"q":"GK.0175/2026"},"level":"info","message":"Successfully executed GetAllMangCap4","timestamp":"2026-03-13T00:39:17.217Z"}
+{"level":"info","message":"Lấy danh sách dữ liệu Mạng Cáp 4 thành công","params":{"limit":1,"q":"GK.0175/2026"},"result":{"count":0,"items":[]},"timestamp":"2026-03-13T00:39:17.218Z"}
+{"input":{"code":"GK.0173/2026","nhanVienThiCong":"latuan3"},"level":"info","message":"Successfully transferred construction employee (Bản Giao Khoán)","timestamp":"2026-03-13T02:03:25.788Z"}
+{"level":"info","message":"Chuyển nhân viên thi công thành công","params":{"code":"GK.0173/2026","nhanVienThiCong":"latuan3"},"result":true,"timestamp":"2026-03-13T02:03:25.789Z"}
+{"input":{"code":"GK.0174/2026","nhanVienThiCong":"latuan3"},"level":"info","message":"Successfully transferred construction employee (Bản Giao Khoán)","timestamp":"2026-03-13T02:03:26.848Z"}
+{"level":"info","message":"Chuyển nhân viên thi công thành công","params":{"code":"GK.0174/2026","nhanVienThiCong":"latuan3"},"result":true,"timestamp":"2026-03-13T02:03:26.848Z"}
+{"level":"info","message":"API Server đã khởi động và sẵn sàng nhận lệnh","timestamp":"2026-03-13T16:42:29.504Z"}
+{"level":"info","message":"API Server đã khởi động và sẵn sàng nhận lệnh","timestamp":"2026-03-14T05:52:32.163Z"}
+{"level":"info","message":"API Server đã khởi động và sẵn sàng nhận lệnh","timestamp":"2026-03-14T23:34:14.830Z"}
+{"level":"info","message":"API Server đã khởi động và sẵn sàng nhận lệnh","timestamp":"2026-03-16T00:10:24.778Z"}

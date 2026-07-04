@@ -1,0 +1,129 @@
+/* Component chính của MegaMenu, chiếm toàn bộ chiều rộng */
+.p-megamenu {
+    width: 100% !important;
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    padding-right: 5%;
+    background-color: transparent !important;
+}
+
+.p-megamenu-panel {
+    position: fixed !important;
+    top: 8% !important;
+    left: 50% !important;
+    transform: translate(-50%) !important;
+    z-index: 9999 !important;
+    width: fit-content;
+    max-width: 90vw;
+    min-width: 40vw;
+    max-height: 80vh;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+    /* background: white !important; */
+    font-size: 0.9rem;
+    padding: 15px;
+}
+
+.p-megamenu-root-list .p-menuitem-active .p-megamenu-panel {
+    background: white !important;
+}
+
+.p-megamenu .p-submenu-list {
+    padding: 0;
+    width: fit-content;
+    max-width: 25rem;
+    display: inline-block;
+    flex-wrap: nowrap;
+}
+
+/* Container lưới cho các mục menu, sử dụng flexbox để sắp xếp */
+.p-megamenu-grid {
+    width: 100% !important;
+    display: grid;
+    grid-template-columns: auto auto auto;
+}
+
+/* Cột trong lưới menu */
+.p-megamenu-grid > div {
+    width: fit-content;
+    display: inline;
+    min-width: 500px !important;
+    margin-bottom: 0.5rem !important;
+}
+
+/* Định dạng tiêu đề của submenu */
+.p-megamenu-submenu-header,
+.p-submenu-header {
+    font-weight: bold !important;
+    font-size: 1rem !important;
+    color: #333 !important;
+    padding: 0.75rem 1rem !important;
+    background-color: #f8f9fa !important;
+    border-bottom: 1px solid #dee2e6 !important;
+    margin-bottom: 0.5rem !important;
+}
+
+/* Điều chỉnh responsive */
+@media screen and (max-width: 1674px) {
+    .p-megamenu-grid {
+        width: 100% !important;
+        display: grid;
+        grid-template-columns: auto auto;
+    }
+    .p-megamenu-grid > div {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .p-megamenu-grid {
+        width: 100% !important;
+        display: grid;
+        grid-template-columns: auto;
+    }
+    .p-megamenu-grid > div {
+        width: 100%;
+    }
+}
+
+.p-megamenu.p-megamenu-horizontal .p-megamenu-root-list > .p-menuitem > .p-menuitem-content .p-menuitem-link .p-menuitem-text,
+.p-megamenu.p-megamenu-horizontal .p-megamenu-root-list > .p-menuitem > .p-menuitem-content .p-menuitem-link .p-submenu-icon {
+    color: #ffffffb3;
+}
+
+.p-megamenu.p-megamenu-horizontal .p-megamenu-root-list > .p-menuitem > .p-menuitem-content .p-menuitem-link .p-menuitem-text:hover,
+.p-megamenu.p-megamenu-horizontal .p-megamenu-root-list > .p-menuitem > .p-menuitem-content .p-menuitem-link .p-submenu-icon:hover {
+    background: #001529 !important;
+    color: #ffffff !important;
+}
+
+.p-megamenu .p-menuitem.p-highlight > .p-menuitem-content,
+.p-megamenu .p-menuitem.p-focus > .p-menuitem-content,
+.p-megamenu .p-menuitem.p-menuitem-active > .p-menuitem-content {
+    background: #001529 !important;
+}
+
+.p-megamenu .p-menuitem.p-highlight > .p-menuitem-content .p-menuitem-link .p-menuitem-text,
+.p-megamenu .p-menuitem.p-highlight > .p-menuitem-content .p-menuitem-link .p-submenu-icon {
+    color: #ffffff !important;
+}
+
+.p-megamenu .p-menuitem-text {
+    line-height: 1.5;
+}
+
+.p-megamenu.p-megamenu-mobile-active .p-megamenu-root-list {
+    background: #001529 !important;
+}
+
+@media screen and (max-width: 500px) {
+    .p-megamenu-mobile-active .p-megamenu-root-list {
+        left: auto !important;
+        right: 0 !important;
+        width: auto !important;
+    }
+}

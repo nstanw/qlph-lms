@@ -1,0 +1,23 @@
+# PostgreSQL Portable (binary, data)
+postgres/
+
+# Playwright MCP screenshots/snapshots
+.playwright-mcp/
+
+# PKS API local copy
+pks-api/
+
+# Project source (commit separately if needed)
+# QLPH/
+
+# Dev docs & notes (local only)
+agent.md
+development_status.md
+
+# SQL seed scripts (local data, không commit lên repo)
+seed_qlph.sql
+seed_qlph_con_thu_2.sql
+
+# Docs generated locally
+docs/
+postgres_temp/

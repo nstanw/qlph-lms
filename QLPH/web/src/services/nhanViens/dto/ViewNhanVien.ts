@@ -1,0 +1,30 @@
+export interface ViewNhanVien {
+    id: number;
+    userID: number;
+    maNhanVien: string;
+    userName: string;
+    hoVaTen: string;
+    manhom: string;
+    mapb: string;
+    machucvu: string;
+    maTruongNhom: string;
+    lastModificationTime: string;
+    isTruongPhong: boolean;
+    viTriLamViec: string;
+    stt: number;
+    maNhanVienNhanViecChuyenViec: string;
+    retire: boolean;
+    isLamViecTheoCa: boolean;
+    isLamViecHanhChinh: boolean;
+    ngayBatDauLamViec: string;
+    ngayKetThucLamViec: string;
+    maViTriLamViec: number;
+    tenViTriLamViec: string;
+    maDiaDiemCongTy: string;
+    moTaViTriLamViec: string;
+    tenDiaDiemLamViec: string;
+    isNhanVienCongTy: boolean;
+    mocThoiGianLamViec: string;
+    thuocDanhSachAnSang: boolean;
+    tenPhongBan: string;
+}

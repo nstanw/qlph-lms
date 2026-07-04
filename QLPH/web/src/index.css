@@ -1,0 +1,109 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+/* Mobile-friendly TimePicker styles */
+.mobile-time-picker .ant-picker-time-panel-column {
+    font-size: 16px !important;
+}
+
+.mobile-time-picker .ant-picker-time-panel-cell-inner {
+    padding: 12px 0 !important;
+    min-height: 48px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+.mobile-time-picker .ant-picker-panel-container {
+    max-width: 100vw !important;
+}
+
+.mobile-time-picker .ant-picker-time-panel {
+    width: auto !important;
+}
+
+/* Larger touch targets for mobile */
+@media (max-width: 768px) {
+    .mobile-time-picker .ant-picker-content {
+        touch-action: pan-y !important;
+    }
+
+    .mobile-time-picker .ant-picker-time-panel-column > li {
+        min-height: 48px !important;
+    }
+}
+
+.ant-btn-primary {
+    background-color: #1da57a !important;
+}
+
+.ant-btn-primary:hover {
+    background-color: #189266 !important;
+}
+
+.ant-btn-variant-solid:disabled {
+    background-color: rgba(0, 0, 0, 0.04) !important;
+    color: rgba(0, 0, 0, 0.25) !important;
+    border: solid 1px #d9d9d9 !important;
+}
+
+/* Thêm quy tắc cho ghost */
+.ant-btn-primary.ant-btn-background-ghost {
+    background-color: transparent !important;
+    color: #1da57a !important;
+    border-color: #1da57a !important;
+}
+
+.ant-btn-primary.ant-btn-background-ghost:hover {
+    background-color: rgba(29, 165, 122, 0.2) !important;
+    border-color: #189266 !important;
+    color: #189266 !important;
+}
+
+.ant-table-tbody > .data-row.red-3 {
+    background-color: #ffa39e;
+}
+.ant-table-tbody > .data-row.red-3:hover > td {
+    background-color: #ff4d4f;
+}
+.ant-table-tbody > .data-row.orange-3 {
+    background-color: #ffd591;
+}
+.ant-table-tbody > .data-row.orange-3:hover > td {
+    background-color: #ffec3d;
+}
+
+.ant-table-tbody > .data-row.lime-8 {
+    background-color: #d3f261;
+}
+.ant-table-tbody > .data-row.lime-8:hover > td {
+    background-color: #bae637 !important;
+}
+.ant-table-tbody > .data-row.yellow-5 {
+    background-color: #ffec3d;
+}
+.ant-table-tbody > .data-row.yellow-5:hover > td {
+    background-color: #d4b106;
+}
+.ant-table-tbody > .data-row.red-5 {
+    background-color: #f57944;
+}
+.ant-table-tbody > .data-row.red-5:hover > td {
+    background-color: #ef5c1d;
+}
+
+.ant-table-tbody > .data-row.purple-8 {
+    background-color: #d3adf7;
+}
+.ant-table-tbody > .data-row.purple-8:hover > td {
+    background-color: #b37feb;
+}
+.ant-table-tbody > .data-row.green-3 {
+    background-color: #85cf78;
+}
+.ant-table-tbody > .data-row.green-3:hover > td {
+    background-color: #378729;
+}
